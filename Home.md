@@ -1,1 +1,1 @@
-Welcome to the IngSoft wiki!
+no
