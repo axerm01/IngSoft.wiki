@@ -12,3 +12,6 @@ questo documento deve riportare in modo sintetico come il progetto è avanzato n
 - Stato della board a inizio e fine sprint. Questo permette di capire la vostra pianificazione e il vostro riuscire a seguire quanto pianificato
 
 5. Aggiornare manuale utente
+- questo documento deve contenere una guida accessibile ad un utente inesperto che spieghi come utilizzare il prodotto realizzato.
+
+6. Aggiornare [Burn Down Chart](https://docs.google.com/spreadsheets/d/10dukIvx0BKSoBxm_Gt7iJB5f6-cH_NI-/edit?usp=sharing&ouid=100752422082946652186&rtpof=true&sd=true)
